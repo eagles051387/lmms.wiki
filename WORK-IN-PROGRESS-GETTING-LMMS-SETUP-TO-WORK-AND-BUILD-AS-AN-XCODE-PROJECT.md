@@ -1,3 +1,3 @@
 1) fork the repository and clone the repository to your local machine
 1a) if you already have a fork and cloned it to your machine make sure its up to date and follow https://github.com/LMMS/lmms/wiki/%5BGit%5D-Fast-forward-personal-branch-to-upstream
-2) setup your system with all needed dependencies to prepare the system for compiling mms as per https://github.com/LMMS/lmms/wiki/Compiling-lmms-(Apple)
+2) setup your system with all needed dependencies to prepare the system for compiling mms as per https://github.com/LMMS/lmms/wiki/Compiling-lmms-(Apple). part 3 in home-brew section can be skipped as you would have cloned your forked repo already unless you want to just compile and build from source for testing.
